@@ -1,0 +1,594 @@
+{
+  "about": "Provenance of every bundled photograph of home-remodeling-company-trace-overlay: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/home-remodeling-company-trace-overlay/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-27",
+  "originals": [
+    {
+      "master": "pexels-19846360.jpg",
+      "source": "pexels",
+      "pexelsId": 19846360,
+      "page": "https://www.pexels.com/photo/living-room-and-kitchen-in-house-19846360/",
+      "photographer": "Lisa Anna",
+      "photographerProfile": "https://www.pexels.com/@lisa-anna-901356985/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/19846360/pexels-photo-19846360.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5999,
+      "height": 4000,
+      "sha256": "c0145aba8906b80de20dc2f546965e00efcffcb324bf8ca224479489b96a0423",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero",
+          "crop": {
+            "left": 500,
+            "top": 0,
+            "width": 5333,
+            "height": 4000
+          },
+          "retouch": [],
+          "alt": "An open-plan room with a grey kitchen along a terracotta wall, a light oak floor, a grey sofa and a round dining table with leather chairs."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7018405.jpg",
+      "source": "pexels",
+      "pexelsId": 7018405,
+      "page": "https://www.pexels.com/photo/stylish-kitchen-interior-and-set-dining-table-7018405/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7018405/pexels-photo-7018405.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "87d2b703be03e198e529a112de88cfeb5c0b39cd37b773b3c29c5d7787eb6eaf",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-kitchen",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 5480,
+              "top": 2400,
+              "width": 400,
+              "height": 420,
+              "blur": 10,
+              "why": "coffee machine brand"
+            },
+            {
+              "left": 5880,
+              "top": 2960,
+              "width": 400,
+              "height": 170,
+              "blur": 10,
+              "why": "oven brand"
+            }
+          ],
+          "alt": "A beige kitchen along two walls, with tall cupboards, and a round glass table with pink chairs in the open space beside it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6207947.jpg",
+      "source": "pexels",
+      "pexelsId": 6207947,
+      "page": "https://www.pexels.com/photo/modern-bathroom-interior-with-freestanding-tub-6207947/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6207947/pexels-photo-6207947.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7250,
+      "height": 4830,
+      "sha256": "230e9e448f21c74492702f25ca9aec15a55efbbd9ef4dc93e48f7f7bea99641c",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-bathroom",
+          "crop": null,
+          "retouch": [],
+          "alt": "A large bathroom with a freestanding bath on a tiled plinth, a glass-walled shower and a floating blue vanity unit."
+        }
+      ]
+    },
+    {
+      "master": "pexels-3404375.jpg",
+      "source": "pexels",
+      "pexelsId": 3404375,
+      "page": "https://www.pexels.com/photo/low-angle-photography-of-clear-glass-roof-3404375/",
+      "photographer": "Thomas balabaud",
+      "photographerProfile": "https://www.pexels.com/@thomas-balabaud-735585/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/3404375/pexels-photo-3404375.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5847,
+      "height": 4026,
+      "sha256": "03c0949dc6ab356f28bda1d85d4438b6130508b81722b3a6f53db513326869b4",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-extension",
+          "crop": {
+            "left": 0,
+            "top": 64,
+            "width": 5847,
+            "height": 3898
+          },
+          "retouch": [],
+          "alt": "Looking up through a glazed roof of large glass panes to a blue sky with one small cloud."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4092026.jpg",
+      "source": "pexels",
+      "pexelsId": 4092026,
+      "page": "https://www.pexels.com/photo/an-empty-basement-4092026/",
+      "photographer": "Curtis Adams",
+      "photographerProfile": "https://www.pexels.com/@curtis-adams-1694007/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4092026/pexels-photo-4092026.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5000,
+      "height": 3333,
+      "sha256": "00972187ba33eafebd0a1ecf70db3d014e8d5b1af7b5476d9c072906b889f78a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-cellar",
+          "crop": null,
+          "retouch": [],
+          "alt": "A stripped-back cellar: block walls, exposed timber joists and cables overhead, a concrete floor and a timber stair."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15798784.jpg",
+      "source": "pexels",
+      "pexelsId": 15798784,
+      "page": "https://www.pexels.com/photo/interior-of-a-room-under-renovation-15798784/",
+      "photographer": "Francesco Ungaro",
+      "photographerProfile": "https://www.pexels.com/@francesco-ungaro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15798784/pexels-photo-15798784.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "18258d3c4c4f4f6b5976ea2438172f16e450aed8ed8a4330f7fa0d9830f38339",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-whole-home",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 4680,
+              "top": 2340,
+              "width": 340,
+              "height": 380,
+              "blur": 12,
+              "why": "coffee machine and box labels"
+            }
+          ],
+          "alt": "A large room in the middle of renovation: bare plaster walls, a cement mixer, buckets and radiators on a dusty floor, light from tall glazed doors."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7937304.jpg",
+      "source": "pexels",
+      "pexelsId": 7937304,
+      "page": "https://www.pexels.com/photo/a-room-under-construction-7937304/",
+      "photographer": "Pavel Danilyuk",
+      "photographerProfile": "https://www.pexels.com/@pavel-danilyuk/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7937304/pexels-photo-7937304.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3337,
+      "height": 4999,
+      "sha256": "1cd5896c9db81c1ce0cb4e1a3008e651815231013e7b7adeadddbd51132a3e4b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-openings",
+          "crop": {
+            "left": 0,
+            "top": 500,
+            "width": 3337,
+            "height": 4171
+          },
+          "retouch": [],
+          "alt": "Two freshly cut openings in a white plastered wall, with the next room and its window seen through them."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8962797.jpg",
+      "source": "pexels",
+      "pexelsId": 8962797,
+      "page": "https://www.pexels.com/photo/a-person-holding-a-blueprint-8962797/",
+      "photographer": "Ivan S",
+      "photographerProfile": "https://www.pexels.com/@ivan-s/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8962797/pexels-photo-8962797.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3648,
+      "height": 5472,
+      "sha256": "762099c7466bd32d16e6b5b5adc4512080abfc7056d06b7e616553fb75d8c1cb",
+      "generated": false,
+      "uses": [
+        {
+          "id": "about-plans",
+          "crop": {
+            "left": 0,
+            "top": 1100,
+            "width": 3648,
+            "height": 2736
+          },
+          "retouch": [],
+          "alt": "Hands spread a printed floor plan of a house across a glass table."
+        }
+      ]
+    },
+    {
+      "master": "pexels-19410342.jpg",
+      "source": "pexels",
+      "pexelsId": 19410342,
+      "page": "https://www.pexels.com/photo/rows-of-townhouses-on-the-hillside-19410342/",
+      "photographer": "Boys in Bristol Photography",
+      "photographerProfile": "https://www.pexels.com/@lebele/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/19410342/pexels-photo-19410342.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "d0d6c301db52b27b3480ca9efaea5320607253cfcd3c935fdf7222d3e3dce4df",
+      "generated": false,
+      "uses": [
+        {
+          "id": "areas-street",
+          "crop": {
+            "left": 300,
+            "top": 1400,
+            "width": 5600,
+            "height": 2333
+          },
+          "retouch": [],
+          "alt": "Rows of terraced houses climbing a hillside, painted in pale colours, with trees in front."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6758773.jpg",
+      "source": "pexels",
+      "pexelsId": 6758773,
+      "page": "https://www.pexels.com/photo/flat-with-table-and-chairs-near-open-kitchen-6758773/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6758773/pexels-photo-6758773.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4612,
+      "height": 3111,
+      "sha256": "cde5d77226279f4e6aa517a1d451ea67fdf5f614c9e4c8c3d9c69a8dda669695",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-kitchen-dining",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 2040,
+              "top": 1850,
+              "width": 440,
+              "height": 100,
+              "blur": 8,
+              "why": "oven brand"
+            }
+          ],
+          "alt": "A dining table with six upholstered chairs in front of a long black and oak kitchen with a marble splashback and a brass pendant light."
+        }
+      ]
+    },
+    {
+      "master": "pexels-20803758.jpg",
+      "source": "pexels",
+      "pexelsId": 20803758,
+      "page": "https://www.pexels.com/photo/shower-in-a-bathroom-20803758/",
+      "photographer": "Alexander F Ungerer",
+      "photographerProfile": "https://www.pexels.com/@alexander-f-ungerer-157458816/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/20803758/pexels-photo-20803758.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4032,
+      "height": 3024,
+      "sha256": "f349541ee992fdbae85fbf7dd35027b3877f87d784027f9baf7c13b94f736ce3",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-bathroom",
+          "crop": null,
+          "retouch": [],
+          "alt": "A tiled bathroom with a double basin unit, a separate toilet compartment through an open door, and a glass shower enclosure."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8143705.jpg",
+      "source": "pexels",
+      "pexelsId": 8143705,
+      "page": "https://www.pexels.com/photo/wicker-dining-set-near-glass-doors-and-windows-8143705/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8143705/pexels-photo-8143705.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7342,
+      "height": 4900,
+      "sha256": "2a0ff009f709b7875b96a7f98d1d5df8b436c84b8eefd42a30c4d572544a13f6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-garden-room",
+          "crop": null,
+          "retouch": [],
+          "alt": "Wicker armchairs around a table in a garden room with floor-to-ceiling glazed doors looking onto pine trees."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16116303.jpg",
+      "source": "pexels",
+      "pexelsId": 16116303,
+      "page": "https://www.pexels.com/photo/a-double-bed-under-a-roof-window-16116303/",
+      "photographer": "Anna Androshuk",
+      "photographerProfile": "https://www.pexels.com/@anna-androshuk-503021094/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16116303/pexels-photo-16116303.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3024,
+      "height": 4032,
+      "sha256": "77b91f310bb214eab28ce2a76da878fcd749a787b2b5952b775a503bca04db5b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-loft",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 1430,
+              "top": 1110,
+              "width": 220,
+              "height": 130,
+              "blur": 8,
+              "why": "roof-window maker's badge"
+            },
+            {
+              "left": 870,
+              "top": 960,
+              "width": 200,
+              "height": 110,
+              "blur": 8,
+              "why": "roof-window maker's badge"
+            }
+          ],
+          "alt": "A double bed under a sloping timber-clad ceiling with an open roof window showing blue sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15798782.jpg",
+      "source": "pexels",
+      "pexelsId": 15798782,
+      "page": "https://www.pexels.com/photo/building-under-renovation-15798782/",
+      "photographer": "Francesco Ungaro",
+      "photographerProfile": "https://www.pexels.com/@francesco-ungaro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15798782/pexels-photo-15798782.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "1e12ba066a2d8748f81b815f32c18537b6b3a09445a0a633ab327df07566fa67",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-opening-1",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 2540,
+              "top": 2880,
+              "width": 360,
+              "height": 680,
+              "blur": 10,
+              "why": "bucket labels"
+            },
+            {
+              "left": 3300,
+              "top": 2580,
+              "width": 420,
+              "height": 320,
+              "blur": 10,
+              "why": "bucket labels"
+            },
+            {
+              "left": 0,
+              "top": 3500,
+              "width": 1000,
+              "height": 660,
+              "blur": 10,
+              "why": "bucket labels"
+            }
+          ],
+          "alt": "A new opening in a block wall, propped while the work goes on, with boards and buckets stacked in the room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15798783.jpg",
+      "source": "pexels",
+      "pexelsId": 15798783,
+      "page": "https://www.pexels.com/photo/building-during-refurbishment-15798783/",
+      "photographer": "Francesco Ungaro",
+      "photographerProfile": "https://www.pexels.com/@francesco-ungaro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15798783/pexels-photo-15798783.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "05b635ecda123adc0dee125bbd04355436cb738be139e58db0d0a1a49dee2da9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-opening-2",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 0,
+              "top": 2380,
+              "width": 620,
+              "height": 520,
+              "blur": 10,
+              "why": "box print"
+            },
+            {
+              "left": 1440,
+              "top": 1980,
+              "width": 820,
+              "height": 560,
+              "blur": 10,
+              "why": "bucket labels"
+            },
+            {
+              "left": 4080,
+              "top": 2650,
+              "width": 700,
+              "height": 500,
+              "blur": 10,
+              "why": "bag labels"
+            }
+          ],
+          "alt": "A room with its walls cut back around the windows, a new block wall, a mesh panel and a stepladder."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15798781.jpg",
+      "source": "pexels",
+      "pexelsId": 15798781,
+      "page": "https://www.pexels.com/photo/major-home-renovation-15798781/",
+      "photographer": "Francesco Ungaro",
+      "photographerProfile": "https://www.pexels.com/@francesco-ungaro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15798781/pexels-photo-15798781.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "8dbc122e2fce30e44a1598339268fba13895e2ff1a50f37f0d49465a0d382651",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-opening-3",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 3300,
+              "top": 2830,
+              "width": 700,
+              "height": 800,
+              "blur": 12,
+              "why": "bag labels"
+            },
+            {
+              "left": 870,
+              "top": 3630,
+              "width": 680,
+              "height": 530,
+              "blur": 10,
+              "why": "bucket labels"
+            },
+            {
+              "left": 4370,
+              "top": 3120,
+              "width": 660,
+              "height": 1040,
+              "blur": 10,
+              "why": "bucket labels"
+            },
+            {
+              "left": 3620,
+              "top": 2600,
+              "width": 240,
+              "height": 240,
+              "blur": 8,
+              "why": "bucket label"
+            }
+          ],
+          "alt": "Looking through a wide new opening under a block wall into a room with a glazed door, with props and building materials on the floor."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4756489.jpg",
+      "source": "pexels",
+      "pexelsId": 4756489,
+      "page": "https://www.pexels.com/photo/renovations-in-a-house-4756489/",
+      "photographer": "Monica Silvestre",
+      "photographerProfile": "https://www.pexels.com/@monica/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4756489/pexels-photo-4756489.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4032,
+      "height": 3024,
+      "sha256": "6da1644b6708c9ae609138794d6977b2aa413bcb9926f6b96186e25725637d91",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-frame-1",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 2680,
+              "top": 880,
+              "width": 240,
+              "height": 160,
+              "blur": 10,
+              "why": "house number"
+            }
+          ],
+          "alt": "Timber studs where a wall has been stripped to its frame, with a panelled door, a staircase and a hall beyond."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4756490.jpg",
+      "source": "pexels",
+      "pexelsId": 4756490,
+      "page": "https://www.pexels.com/photo/interior-of-a-building-during-renovations-4756490/",
+      "photographer": "Monica Silvestre",
+      "photographerProfile": "https://www.pexels.com/@monica/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4756490/pexels-photo-4756490.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 2922,
+      "height": 3898,
+      "sha256": "7191e89e77c34e7fad2e90adef2ac04ef0f8200bd35376f30adc74c99292aa44",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-frame-2",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 2922,
+            "height": 2750
+          },
+          "retouch": [],
+          "alt": "A room stripped back to a brick chimney breast and the ceiling joists, with old doors and trim leaning against the wall."
+        }
+      ]
+    }
+  ]
+}
